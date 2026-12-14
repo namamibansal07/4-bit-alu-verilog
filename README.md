@@ -84,23 +84,6 @@ The testbench contains 12 test cases covering:
 
 The testbench includes automatic result checking and PASS/FAIL reporting.
 
-## Project Screenshots
-
-### 1. Simulation Results
-All 12 test cases passed the automated verification checks.
-
-![Simulation Results](screenshots/simulation-results.png)
-
-### 2. GTKWave Simulation Waveform
-Waveform showing the ALU inputs, opcode, result and status flags.
-
-![GTKWave Waveform](screenshots/waveform.png)
-
-### 3. Yosys Synthesis Report
-Generic synthesis statistics generated using Yosys.
-
-![Yosys Synthesis Report](screenshots/synthesis-report.png)
-
 ### Run the simulation
 
 From the project root directory:
