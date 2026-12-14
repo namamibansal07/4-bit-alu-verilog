@@ -1,0 +1,185 @@
+$date
+	Mon Dec 14 23:41:48 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module alu_tb $end
+$var wire 1 ! zero $end
+$var wire 4 " result [3:0] $end
+$var wire 1 # carry $end
+$var reg 4 $ A [3:0] $end
+$var reg 4 % B [3:0] $end
+$var reg 3 & opcode [2:0] $end
+$var integer 32 ' failed [31:0] $end
+$var integer 32 ( passed [31:0] $end
+$scope module uut $end
+$var wire 4 ) A [3:0] $end
+$var wire 4 * B [3:0] $end
+$var wire 3 + opcode [2:0] $end
+$var reg 1 # carry $end
+$var reg 4 , result [3:0] $end
+$var reg 5 - temp [4:0] $end
+$var reg 1 ! zero $end
+$upscope $end
+$scope task check_result $end
+$var reg 1 . expected_carry $end
+$var reg 4 / expected_result [3:0] $end
+$var reg 1 0 expected_zero $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+x0
+bx /
+x.
+b101 -
+b101 ,
+b0 +
+b10 *
+b11 )
+b0 (
+b0 '
+b0 &
+b10 %
+b11 $
+0#
+b101 "
+0!
+$end
+#10
+00
+0.
+b101 /
+#11
+1!
+1#
+b10000 -
+b0 "
+b0 ,
+b1 %
+b1 *
+b1111 $
+b1111 )
+b1 (
+#21
+10
+1.
+b0 /
+#22
+b0 -
+1!
+0#
+b0 %
+b0 *
+b0 $
+b0 )
+b10 (
+#32
+0.
+#33
+1#
+b10 "
+b10 ,
+b10 -
+0!
+b1 &
+b1 +
+b11 %
+b11 *
+b101 $
+b101 )
+b11 (
+#43
+00
+1.
+b10 /
+#44
+b11110 -
+0#
+b1110 "
+b1110 ,
+b101 %
+b101 *
+b11 $
+b11 )
+b100 (
+#54
+0.
+b1110 /
+#55
+1!
+1#
+b0 -
+b0 "
+b0 ,
+b101 $
+b101 )
+b101 (
+#65
+10
+1.
+b0 /
+#66
+b1000 "
+b1000 ,
+0!
+0#
+b10 &
+b10 +
+b1100 %
+b1100 *
+b1010 $
+b1010 )
+b110 (
+#76
+00
+0.
+b1000 /
+#77
+1!
+b0 "
+b0 ,
+b101 &
+b101 +
+b111 (
+#87
+10
+b0 /
+#88
+1!
+b110 &
+b110 +
+b1000 (
+#99
+1!
+b111 &
+b111 +
+b1001 (
+#110
+b1110 "
+b1110 ,
+0!
+b11 &
+b11 +
+b1010 (
+#120
+00
+b1110 /
+#121
+b110 "
+b110 ,
+b100 &
+b100 +
+b1011 (
+#131
+b110 /
+#132
+b1100 (

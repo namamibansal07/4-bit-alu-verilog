@@ -1,0 +1,6 @@
+# Compiled simulation files
+simulation/*.out
+
+# Editor and temporary files
+.vscode/
+*.log
