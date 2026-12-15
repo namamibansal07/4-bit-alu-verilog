@@ -130,17 +130,20 @@ The generic synthesis result contains 81 logic cells. This is a generic synthesi
 ### 1. Simulation Results
 All 12 test cases passed the automated verification checks.
 
-![Simulation Results](screenshots/simulation-results.png)
+<img width="602" height="474" alt="simulation-results" src="https://github.com/user-attachments/assets/fd9cab65-88b1-464b-b093-e8fbaa36d537" />
+
 
 ### 2. GTKWave Simulation Waveform
 Waveform showing the ALU inputs, opcode, result and status flags.
 
-![GTKWave Waveform](screenshots/waveform.png)
+<img width="996" height="627" alt="waveform" src="https://github.com/user-attachments/assets/ab6d73d7-d9a9-4674-97c4-5f3f21f0dd55" />
+
 
 ### 3. Yosys Synthesis Report
 Generic synthesis statistics generated using Yosys.
 
-![Yosys Synthesis Report](screenshots/synthesis-report.png)
+<img width="443" height="346" alt="synthesis-report" src="https://github.com/user-attachments/assets/44c22b78-7471-4cfe-beb8-7e087be3a473" />
+
 
 ## Tools Used
 
